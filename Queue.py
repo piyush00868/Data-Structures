@@ -25,3 +25,4 @@ q.enqueue(3)
 print(q.dequeue())  # Output: 1
 print(q.dequeue())  # Output: 2
 print(q.dequeue())  # Output: 3
+print(q.dequeue())  # Raises Exception: Queue is empty. Cannot dequeue.
