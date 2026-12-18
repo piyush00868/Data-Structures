@@ -1,1 +1,0 @@
-stack1.pop()
